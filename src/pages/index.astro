@@ -18,22 +18,23 @@ const schemaGraph = buildGraph(
     url: `${SITE_URL}/`,
     name: 'Carlos Molina',
     description:
-      'I help companies and teams deliver software that delights, on time, by bridging the gap between technical architecture and sustainable business goals.',
+      'Staff Engineer based in Temuco, Chile. I help companies and teams deliver software that delights, on time, by bridging the gap between technical architecture and sustainable business goals.',
     publisher: personRef,
     inLanguage: 'en',
   },
 );
 ---
 
-<Base title="Software Architecture Consultant" description="I help companies and teams deliver software that delights, on time, by bridging the gap between technical architecture and sustainable business goals.">
+<Base title="Staff Engineer & Software Architecture Consultant" description="Staff Engineer based in Temuco, Chile. I help companies and teams deliver software that delights, on time, by bridging the gap between technical architecture and sustainable business goals.">
   <script is:inline slot="head" type="application/ld+json" set:html={JSON.stringify(schemaGraph)} />
   <!-- Hero -->
   <section class="hero">
     <div class="hero__text">
       <h1 class="headline-xl">Software Architecture Consulting for Engineering Teams.</h1>
       <p class="body-lg muted">
-        I help companies and teams deliver software that delights, on time, by bridging the gap
-        between technical architecture and sustainable business goals.
+        I'm a Staff Engineer based in Temuco, Chile. I help companies and teams deliver software
+        that delights, on time, by bridging the gap between technical architecture and sustainable
+        business goals.
       </p>
       <a href="/about/services/" class="btn-outline">View Services</a>
     </div>

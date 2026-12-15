@@ -10,9 +10,9 @@ export function buildPersonSchema(image: string | object) {
     alternateName: 'Carlos Andrés Molina Avendaño',
     url: `${SITE_URL}/`,
     image,
-    jobTitle: 'Software Architect',
+    jobTitle: 'Staff Engineer',
     description:
-      'I help companies and teams deliver software that delights, on time, by bridging the gap between technical architecture and sustainable business goals.',
+      'Staff Engineer based in Temuco, Chile. I help companies and teams deliver software that delights, on time, by bridging the gap between technical architecture and sustainable business goals.',
     sameAs: [
       'https://www.linkedin.com/in/carlosmolinaav/',
       'https://github.com/cmolina',
@@ -28,14 +28,21 @@ export function buildPersonSchema(image: string | object) {
     ],
     hasOccupation: {
       '@type': 'Occupation',
-      name: 'Software Architect',
+      name: 'Staff Engineer',
       occupationLocation: { '@type': 'Country', name: 'Chile' },
     },
-    worksFor: {
-      '@type': 'Organization',
-      name: 'Molina Systems',
-      url: 'https://molina.systems',
-    },
+    worksFor: [
+      {
+        '@type': 'Organization',
+        name: 'Molina Systems',
+        url: 'https://molina.systems',
+      },
+      {
+        '@type': 'Organization',
+        name: 'Reginheim',
+        url: 'https://reginheim.cl',
+      },
+    ],
     contactPoint: {
       '@type': 'ContactPoint',
       contactType: 'customer enquiries',
