@@ -1,6 +1,6 @@
 ---
 title: "Configuring git for the first time"
-description: "Do you have a new development laptop and you need to configure git? I got you covered"
+description: "Setting up git for the first time? Copy-paste config commands for name, email, autocorrect, default branch, and pull.ff only."
 date: 2021-06-14
 tags: [tools, git]
 update: 2021-10-04

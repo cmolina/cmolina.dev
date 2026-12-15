@@ -2,6 +2,7 @@
 title: "Small Things Matter: Returning early"
 description: Small improvements add up. Sadly, the same thing happen with less fortunate decisions. Keep your code with less indentation with this trick.
 date: 2020-01-16
+update: 2026-12-15
 tags: [software-engineering]
 ---
 
@@ -87,5 +88,14 @@ function getScheduledClasses(req, res) {
 This code presents less indentation, which improves readability. In the first snippet, indentation is correlated to conditionals; in the latest, conditions are presented in a procedural way.
 
 Notice that both snippets have the same amount of lines, however the second one has way more new lines to separate the intention of each block.
+
+## When to reach for it
+Return early when a function has preconditions: missing input, invalid state, unauthenticated users, or empty results. Handle those cases first so the happy path stays at the lowest indentation level.
+
+- Keep guard clauses short. If a condition needs a comment, extract a named variable or function.
+- Return explicit results instead of assigning to a variable only to branch on it later.
+- Prefer a readable expression when it is clearer than several returns. `else` is not forbidden; the aim is to make the common path obvious.
+
+If you want to apply this while writing tests, [AC/DC: Acceptance Criteria Designed Coding](/posts/2024/05/rock-with-acdc/) shows how small tests and early returns keep functions focused.
 
 What do you think of the technique? Have you used before? Do you think it may make sense applied to your codebase?

@@ -1,5 +1,5 @@
 ---
-export const meta = { title: 'About Me' };
+export const meta = { title: 'Staff Engineer', description: 'Meet Carlos Molina, Staff Engineer and founder of Molina Systems and Reginheim in Temuco, Chile. Clarity, sustainability, and code built to last.' };
 
 import Image from '../../components/Image.astro';
 import Base from '../../layouts/Base.astro';
@@ -15,15 +15,15 @@ const schemaGraph = buildGraph(
   {
     '@type': 'ProfilePage',
     url: `${SITE_URL}/about/me/`,
-    name: 'About Me | Carlos Molina',
+    name: 'Staff Engineer | Carlos Molina',
     mainEntity: buildPersonSchema(`${SITE_URL}/og/about/me.png`),
   },
 );
 ---
 
 <Base
-  title="About Me"
-  description="Meet Carlos Molina — Staff Engineer, founder of Molina Systems and Reginheim, based in Temuco, Chile. Passionate about clarity, sustainability, and code that lasts decades."
+  title="Staff Engineer"
+  description="Meet Carlos Molina, Staff Engineer and founder of Molina Systems and Reginheim in Temuco, Chile. Clarity, sustainability, and code built to last."
 >
   <script is:inline slot="head" type="application/ld+json" set:html={JSON.stringify(schemaGraph)} />
 

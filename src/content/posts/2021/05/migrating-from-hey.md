@@ -1,6 +1,6 @@
 ---
 title: "Migrating away from hey.com"
-description: "How to leave a product you love when you can't ignore politics"
+description: "How I left Hey email for Proton Mail: custom domain setup, Sieve filters, and a screening workflow that mimics Hey."
 date: 2021-05-04
 tags: [personal]
 ---
