@@ -1,5 +1,5 @@
 ---
-export const meta = { title: 'Services' };
+export const meta = { title: 'Software Architecture Consulting Services', description: 'Software architecture consulting for teams: resilient systems, faster delivery, and high-performing engineering cultures.' };
 
 import Base from '../../layouts/Base.astro';
 import { SITE_URL, personRef, buildBreadcrumbs, buildGraph } from '../../utils/schema';
@@ -14,7 +14,7 @@ const schemaGraph = buildGraph(
     name: 'Carlos Molina — Software Architecture Consulting',
     url: pageUrl,
     description:
-      'I help technology organisations build resilient software systems and high-performing engineering cultures through strategic consultancy and hands-on expertise.',
+      'Software architecture consulting for teams: resilient systems, faster delivery, and high-performing engineering cultures.',
     provider: personRef,
     areaServed: 'Worldwide',
     availableLanguage: ['English', 'Spanish'],
@@ -34,7 +34,7 @@ const schemaGraph = buildGraph(
 );
 ---
 
-<Base title="Services" description="I help technology organisations build resilient software systems and high-performing engineering cultures through strategic consultancy and hands-on expertise.">
+<Base title="Software Architecture Consulting Services" description="Software architecture consulting for teams: resilient systems, faster delivery, and high-performing engineering cultures.">
   <script is:inline slot="head" type="application/ld+json" set:html={JSON.stringify(schemaGraph)} />
 
   <!-- Breadcrumbs -->
@@ -46,7 +46,7 @@ const schemaGraph = buildGraph(
 
   <!-- Hero -->
   <header class="page-header">
-    <h1 class="headline-xl">Engineering precision for high-impact teams.</h1>
+    <h1 class="headline-xl">Software architecture consulting for high-impact teams.</h1>
     <p class="body-lg muted">
       I help technology organisations build resilient software systems and high-performing
       engineering cultures through strategic consultancy and hands-on expertise.
@@ -112,7 +112,8 @@ const schemaGraph = buildGraph(
         <h3 class="headline-md">Accessibility</h3>
         <p class="body-md muted">
           Inclusive digital products. WCAG compliance audits and implementation strategies to ensure
-          your software is usable by everyone.
+          your software is usable by everyone. See how I implemented a
+          <a href="/posts/2020/09/create-dark-theme/">dark theme that respects user preference</a>.
         </p>
         <div class="service-card__underline"></div>
       </div>

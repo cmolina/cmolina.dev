@@ -1,6 +1,6 @@
 ---
-title: "Rock Your Code with AC/DC: Acceptance Criteria Designed Coding"
-description: "Today I am sharing a new technique I’ve been crafting for the past few years, that has allowed me to move fast in projects while maintaining high code quality"
+title: "AC/DC: Acceptance Criteria Designed Coding"
+description: "Test-driven coding with Acceptance Criteria: write one failing test per criterion, then the minimum code to pass. A practical AC/DC example."
 date: 2024-05-22
 tags: [software-engineering, testing]
 ---
@@ -152,3 +152,5 @@ export function calculateTotalPrice(cart) {
 Following AC/DC ensures you cover all the acceptance criteria in a user story, providing a safety net that alerts you if any criteria ever break. This technique lets you move fast in projects while maintaining stellar code quality. It’s like having your own coding concert where every function hits the perfect note.
 
 So, turn up the volume on your coding skills and give AC/DC a spin. You might just find yourself rocking out more efficient, reliable, and downright awesome code. Rock on! 🎸
+
+If you want to keep production code small too, [Small Things Matter: Returning early](/posts/2020/01/return-early/) covers the guard-clause style used in the examples above.
