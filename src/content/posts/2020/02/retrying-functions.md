@@ -113,4 +113,6 @@ And the reasons are:
 
 Another advantage of using a snippet to encapsulate the retry logic, instead of mixing it with the business logic, is that we can write it once and reused in your whole project as needed. You may even install one its versions available at [NPM](https://www.npmjs.com/search?q=retry) which include different retry strategies, if you need them.
 
+If you need a refresher on Promise chaining before writing your own retry helper, read [Know your tools: JavaScript Promises](/posts/2019/08/demistify-promises/). For the limits of timing out async work, see [Time-out functions in JavaScript](/posts/2020/06/timeout-functions/).
+
 I read your feedback in the comments below. Happy retrying!

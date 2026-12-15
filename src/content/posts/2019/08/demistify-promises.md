@@ -2,6 +2,7 @@
 title: "Know your tools: JavaScript Promises"
 description: I am sure you have used Promises before, but if you avoid them because of their mystical behavior, this article is for you.
 date: 2019-08-07
+update: 2026-12-15
 tags: [javascript]
 ---
 
@@ -339,5 +340,7 @@ const main = async () => {
 ```
 
 Currently, `Promises` are [widely supported](https://caniuse.com/#feat=promises) across browsers [as well as](https://caniuse.com/#feat=async-functions) `async functions`, both over 90%. The recommendation is to understand who are your users and polyfill and/or transpile if it makes sense.
+
+If you want to practice what you learned here, read [Retrying functions in JavaScript](/posts/2020/02/retrying-functions/) and [Time-out functions in JavaScript](/posts/2020/06/timeout-functions/).
 
 Hope you have learn something today. Do you have your own rules or advances uses cases for Promises? Comment them below. Have a nice week!

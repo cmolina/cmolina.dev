@@ -2,6 +2,7 @@
 title: "Create a dark theme"
 description: "Learnings from adding support to dark mode to my website"
 date: 2020-09-30
+update: 2026-12-15
 tags: [web, css]
 ---
 
@@ -76,6 +77,15 @@ On my first dark theme implementation, I totally forgot about ensuring the focus
 :focus {
     outline: thick solid var(--primary-color);  /* ensure the color works for both themes */
     outline-offset: .3rem;
+}
+```
+
+### Also set `color-scheme`
+Adding `color-scheme: light dark` to `:root` tells the browser the page supports both themes, so native controls such as scrollbars, form inputs, and the default canvas adapt too. Without it, dark mode can leave bright form controls that clash with your palette.
+
+``` css
+:root {
+    color-scheme: light dark;
 }
 ```
 

@@ -2,6 +2,7 @@
 title: Using images for every resolution
 description: Learn how browsers can choose the right image for different screen resolutions
 date: 2019-07-08
+update: 2026-12-15
 tags: [web, frontend]
 ---
 
@@ -76,6 +77,20 @@ In my example, the code for my icon looks like this
     alt=""
     />
 ```
+
+## What about responsive layouts?
+The `1x/2x/3x` descriptors cover device pixel density, but if an image also changes width across screen sizes, use width descriptors (`w`) together with a `sizes` attribute. The browser then combines viewport size and pixel density to pick the smallest file that still looks sharp:
+
+``` html
+<img
+    src="icon-25.png"
+    srcset="icon-25.png 25w, icon-50.png 50w, icon-75.png 75w"
+    sizes="25px"
+    alt=""
+    />
+```
+
+Keep the `src` fallback for older browsers and list widths in ascending order.
 
 ## Conclusion
 

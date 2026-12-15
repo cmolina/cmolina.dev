@@ -67,3 +67,5 @@ How can you avoid writing uninterruptible functions? Here I bring some ideas:
 - always return a Promise
 - ensure your Promises are catching errors
 - ensure, for loops and recursion, that the function will stop
+
+If you are new to Promises, [Know your tools: JavaScript Promises](/posts/2019/08/demistify-promises/) explains the chaining behavior behind `Promise.resolve()` and `Promise.race()`. You can also compare this with [Retrying functions in JavaScript](/posts/2020/02/retrying-functions/).
